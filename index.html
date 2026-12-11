@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InvoiceOnce — No-Subscription PDF Invoice & Estimate Maker for iOS</title>
+  <style>
+    :root { --navy: #14458C; --bg: #F7F9FC; --text: #111827; --muted: #4B5563; --card: #FFFFFF; --border: #E5E7EB; --green: #0E8A44; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    header { background: linear-gradient(135deg, #0D2652 0%, #1B4B96 100%); color: #fff; padding: 64px 24px 56px; text-align: center; }
+    header .badge { display: inline-block; background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28); padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 600; margin-bottom: 18px; }
+    header h1 { font-size: clamp(32px, 5vw, 48px); font-weight: 800; letter-spacing: -0.02em; margin-bottom: 14px; }
+    header p { max-width: 620px; margin: 0 auto 28px; font-size: 18px; color: rgba(255,255,255,0.88); }
+    .cta-row { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .btn { display: inline-block; padding: 13px 24px; border-radius: 12px; font-weight: 700; text-decoration: none; font-size: 15px; }
+    .btn-primary { background: #FCD34D; color: #111827; }
+    .btn-ghost { background: rgba(255,255,255,0.12); color: #fff; border: 1px solid rgba(255,255,255,0.3); }
+    main { max-width: 960px; margin: -24px auto 64px; padding: 0 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 24px; box-shadow: 0 4px 16px rgba(17,24,39,0.04); }
+    .card h3 { font-size: 17px; margin-bottom: 8px; color: var(--navy); }
+    .card p { font-size: 14px; color: var(--muted); }
+    .pricing { margin-top: 32px; background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 32px; text-align: center; }
+    .pricing h2 { font-size: 26px; margin-bottom: 10px; }
+    .pricing p { color: var(--muted); max-width: 580px; margin: 0 auto; }
+    footer { text-align: center; padding: 32px 20px 48px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--border); }
+    footer a { color: var(--navy); text-decoration: none; margin: 0 12px; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="badge">Built for Freelancers &amp; Contractors · iOS</div>
+    <h1>Pay Once. Invoice Forever.</h1>
+    <p>Create print-grade vector PDF invoices &amp; estimates offline in 30 seconds — zero forced login, zero watermarks, and zero $100/year subscription traps.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="./support.html">Contact Support</a>
+      <a class="btn btn-ghost" href="./privacy.html">Privacy Policy</a>
+    </div>
+  </header>
+  <main>
+    <div class="grid">
+      <div class="card">
+        <h3>No Subscription Required</h3>
+        <p>Start free with 3 watermark-free PDFs every month. Unlock unlimited invoices, branding, and tax CSV exports forever with a single $19.99 one-time purchase.</p>
+      </div>
+      <div class="card">
+        <h3>100% Offline &amp; Local-First</h3>
+        <p>Works reliably in basements, crawlspaces, and rural job sites without cell signal. Your invoices and client list stay on your device — never locked behind a paywall.</p>
+      </div>
+      <div class="card">
+        <h3>Per-Item Tax &amp; Job Names</h3>
+        <p>Mark materials as taxable and labor as tax-exempt on the exact same invoice. Organize multiple projects per client cleanly and convert estimates in 1 tap.</p>
+      </div>
+      <div class="card">
+        <h3>Crisp Vector PDFs &amp; PAID Stamp</h3>
+        <p>Selectable-text multi-page vector PDFs with 3 executive templates, your business logo, finger-drawn signature, and a green PAID receipt stamp.</p>
+      </div>
+      <div class="card">
+        <h3>Tax-Season Ready</h3>
+        <p>Built-in cash-basis monthly revenue chart, quarterly self-employment tax set-aside estimator, and clean numeric CSV export for your CPA or QuickBooks.</p>
+      </div>
+      <div class="card">
+        <h3>Zero Triple-Dipping Fees</h3>
+        <p>Include your own Zelle, Venmo, PayPal, or bank transfer instructions directly on the invoice. Keep 100% of what your clients pay you.</p>
+      </div>
+    </div>
+    <section class="pricing">
+      <h2>Simple, Honest Pricing</h2>
+      <p>Free: 3 watermark-free PDF exports/month &amp; unlimited history viewing.<br />
+      Pro Lifetime: <strong>$19.99 one-time</strong> (Family Shareable) · Optional Pro Annual: $14.99/year with 3-day free trial.</p>
+    </section>
+  </main>
+  <footer>
+    <p>
+      <a href="./index.html">Home</a>
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./support.html">Support</a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms (Apple EULA)</a>
+    </p>
+    <p style="margin-top: 12px;">&copy; 2026 InvoiceOnce · Zhejiang Zhiyan Technology Co., Ltd.</p>
+  </footer>
+</body>
+</html>
